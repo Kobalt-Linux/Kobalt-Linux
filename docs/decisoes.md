@@ -21,6 +21,8 @@ As decisões que afetam o gerenciador de pacotes também ficam registradas no KP
 | K12 | 2026-11-27 | O `kpb-user` **não tem home persistente**: a home no `passwd` é `/dev/null`. Cada build recebe um `HOME` descartável (KPB: D33). |
 | K13 | 2026-11-28 | **Rolling release.** Não há garantia de coerência entre combinações de versões no repositório, e a verificação fica com o cliente (KPB: D36). Atualizações parciais não são suportadas. |
 | K14 | 2026-11-27 | **Diretórios de runtime** dos serviços são criados com `checkpath` no `start_pre()` do script OpenRC. Os `tmpfiles.d` do upstream são aplicados por uma ferramenta `tmpfiles` independente, executada por um serviço de boot do OpenRC e por um hook `PostTransaction` do KPB (KPB: D29). |
+| K15 | 2026-11-28 | **Receitas sob 0BSD**, como no Arch: KPBUILDs, scripts `.install`, hooks, `sysusers.d` e demais arquivos de empacotamento do Kobalt. Qualquer um pode reaproveitá-los sem obrigações. |
+| K16 | 2026-11-29 | **Documentação do Kobalt sob CC-BY-SA-4.0**, como a do KPB. O texto está em `docs/LICENSE`. |
 
 ## Em aberto
 
